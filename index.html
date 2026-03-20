@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Flores Amarillas para Allison Valencia</title>
+    <meta
+      name="description"
+      content="Experiencia romántica interactiva con flores amarillas para Allison Valencia."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Parisienne&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app" id="app">
+      <div class="ambient-glow" aria-hidden="true">
+        <span class="glow glow--one"></span>
+        <span class="glow glow--two"></span>
+        <span class="glow glow--three"></span>
+      </div>
+
+      <div class="particle-layer" id="particle-layer" aria-hidden="true"></div>
+
+      <section id="intro-screen" class="screen intro-screen" aria-label="Pantalla inicial">
+        <div class="intro-card">
+          <button
+            id="envelope"
+            class="envelope"
+            type="button"
+            aria-label="Abrir mensaje especial para Allison Valencia"
+          >
+            <span class="envelope__shadow"></span>
+            <span class="envelope__back"></span>
+            <span class="envelope__letter"></span>
+            <span class="envelope__front"></span>
+            <span class="envelope__flap"></span>
+          </button>
+          <p class="tap-text">Toca aquí</p>
+        </div>
+      </section>
+
+      <section
+        id="experience-screen"
+        class="screen experience-screen"
+        aria-live="polite"
+        aria-atomic="true"
+      >
+        <button
+          id="music-toggle"
+          class="music-toggle"
+          type="button"
+          aria-label="Controlar música de fondo"
+          aria-pressed="false"
+          data-state="unavailable"
+        >
+          Música: no disponible
+        </button>
+
+        <div class="content">
+          <h1 id="name-message" class="message name-message">Allison Valencia 🌼</h1>
+
+          <p id="main-message" class="message main-message">
+            Estas son tus flores amarillas en este día especial
+          </p>
+
+          <div class="bouquet-shell">
+            <svg
+              id="bouquet"
+              class="bouquet"
+              viewBox="0 0 420 520"
+              role="img"
+              aria-label="Ramo animado de flores amarillas"
+            >
+              <defs>
+                <radialGradient id="petalGradient" cx="48%" cy="28%" r="78%">
+                  <stop offset="0%" stop-color="#fff4b8" />
+                  <stop offset="55%" stop-color="#ffd84d" />
+                  <stop offset="100%" stop-color="#e3b23c" />
+                </radialGradient>
+                <radialGradient id="petalInnerGradient" cx="50%" cy="40%" r="75%">
+                  <stop offset="0%" stop-color="#fff8cc" />
+                  <stop offset="100%" stop-color="#f6c13e" />
+                </radialGradient>
+                <linearGradient id="leafGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#9ed08b" />
+                  <stop offset="100%" stop-color="#5e9c57" />
+                </linearGradient>
+                <linearGradient id="paperGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#3a2b42" />
+                  <stop offset="100%" stop-color="#211726" />
+                </linearGradient>
+                <radialGradient id="glowGradient" cx="50%" cy="50%" r="65%">
+                  <stop offset="0%" stop-color="rgba(255, 230, 120, 0.85)" />
+                  <stop offset="100%" stop-color="rgba(255, 230, 120, 0)" />
+                </radialGradient>
+              </defs>
+
+              <g id="bouquet-glow-layer">
+                <ellipse id="bouquet-glow" cx="210" cy="275" rx="152" ry="132"></ellipse>
+              </g>
+
+              <g id="stems-layer"></g>
+              <g id="leaves-layer"></g>
+              <g id="petals-layer"></g>
+
+              <g id="wrapper-layer">
+                <path class="wrapper" d="M100 490 L320 490 L210 264 Z"></path>
+                <path class="wrapper-edge" d="M210 264 L320 490 L286 490 L210 310 Z"></path>
+                <path class="wrapper-edge wrapper-edge--left" d="M210 264 L100 490 L133 490 L210 315 Z"></path>
+              </g>
+
+              <g id="ribbon-layer">
+                <rect class="ribbon" x="147" y="406" width="126" height="18" rx="9"></rect>
+                <path class="ribbon-knot" d="M208 399 C194 387 178 386 168 397 C182 402 189 418 184 432 C197 426 207 419 210 410 Z"></path>
+                <path class="ribbon-knot" d="M212 399 C226 387 242 386 252 397 C238 402 231 418 236 432 C223 426 213 419 210 410 Z"></path>
+              </g>
+            </svg>
+          </div>
+
+          <p id="final-message" class="message final-message">Te amo amor</p>
+
+          <button id="replay-btn" class="replay-btn" type="button">Ver otra vez</button>
+        </div>
+      </section>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
